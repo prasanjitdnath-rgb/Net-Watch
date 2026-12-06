@@ -31,7 +31,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Build debug + release APK
-        run: gradle assembleDebug assembleRelease --no-daemon --stacktrace
+        run: ./gradlew assembleDebug assembleRelease --no-daemon --stacktrace
 
       - name: Rename APKs
         run: |
